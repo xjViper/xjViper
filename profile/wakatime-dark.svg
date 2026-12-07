@@ -138,7 +138,7 @@
             data-testid="lang-progress"
             x="0"
             y="0"
-            width="90.954"
+            width="91.04699999999998"
             height="8"
             fill="#083fa1"
           />
@@ -146,9 +146,9 @@
           <rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="90.954"
+            x="91.04699999999998"
             y="0"
-            width="85.374"
+            width="85.46699999999998"
             height="8"
             fill="#f1e05a"
           />
@@ -156,9 +156,9 @@
           <rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="176.32799999999997"
+            x="176.51399999999995"
             y="0"
-            width="64.3095"
+            width="64.35600000000001"
             height="8"
             fill="#3178c6"
           />
@@ -166,9 +166,9 @@
           <rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="240.6375"
+            x="240.86999999999995"
             y="0"
-            width="57.6135"
+            width="57.381"
             height="8"
             fill="#5ce600"
           />
@@ -198,7 +198,7 @@
             data-testid="lang-progress"
             x="357.95699999999994"
             y="0"
-            width="19.716"
+            width="19.7625"
             height="8"
             fill="#0060ac"
           />
@@ -206,7 +206,7 @@
           <rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="377.67299999999994"
+            x="377.7194999999999"
             y="0"
             width="18.925500000000003"
             height="8"
@@ -216,7 +216,7 @@
           <rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="396.59849999999994"
+            x="396.6449999999999"
             y="0"
             width="16.1355"
             height="8"
@@ -226,9 +226,9 @@
           <rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="412.7339999999999"
+            x="412.7804999999999"
             y="0"
-            width="8.091000000000001"
+            width="8.1375"
             height="8"
             fill="#237346"
           />
@@ -236,7 +236,7 @@
           <rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="420.82499999999993"
+            x="420.9179999999999"
             y="0"
             width="7.3935"
             height="8"
@@ -246,9 +246,9 @@
           <rect
             mask="url(#rect-mask)"
             data-testid="lang-progress"
-            x="428.21849999999995"
+            x="428.3114999999999"
             y="0"
-            width="7.347"
+            width="7.254"
             height="8"
             fill="#292929"
           />
@@ -488,7 +488,7 @@
     <g transform="translate(230, 50)">
       <circle cx="5" cy="6" r="5" fill="#5ce600" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        OpenEdge ABL - 25 hrs 49 mins
+        OpenEdge ABL - 25 hrs 40 mins
       </text>
     </g>
   
@@ -544,7 +544,7 @@
     <g transform="translate(230, 150)">
       <circle cx="5" cy="6" r="5" fill="#292929" />
       <text data-testid="lang-name" x="15" y="10" class='lang-name'>
-        JSON - 3 hrs 17 mins
+        JSON - 3 hrs 15 mins
       </text>
     </g>
   
